@@ -1,4 +1,4 @@
-# Mes 5: IA para Producción Multimedia Avanzada (Música, Video, Voice Cloning, Automatización) (Versión Extensa)
+# Mes 5: IA para Producción Multimedia Avanzada (Música, Video, Voice Cloning, Automatización)
 
 Este mes se divide en 4 semanas (17 a 20). Se aplica todo lo aprendido para **creación de contenido multimedia**, **clonación de voz**, **automatización de redes**, etc.
 
