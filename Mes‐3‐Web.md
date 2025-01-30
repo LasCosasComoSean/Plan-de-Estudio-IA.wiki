@@ -1,4 +1,4 @@
-# Mes 3: Integración Web, Diseño de Interfaz y Despliegue (Versión Extensa)
+# Mes 3: Integración Web, Diseño de Interfaz y Despliegue
 
 Se enfoca en UI/UX (Figma), front-end y back-end con Python, y despliegue en la nube.
 
