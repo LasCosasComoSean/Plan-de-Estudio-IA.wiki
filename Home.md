@@ -1,6 +1,6 @@
 # Plan de Estudio de 5 Meses: IA, Automatización y Producción Multimedia Avanzada
 
-¡Bienvenido/a al Wiki! Aquí encontrarás **un plan de estudio muy detallado**, dividido en 5 Meses, para convertirte en un(a) profesional de la IA, con especial énfasis en:
+¡Bienvenido/a al Wiki! Aquí encontrarás un plan de estudio muy detallado, dividido en 5 Meses, para convertirte en un(a) profesional de la IA, con especial énfasis en:
 
 1. **Fundamentos de Python y ML** (Mes 1)  
 2. **LLMs, Prompt Engineering y Agentes** (Mes 2)  
@@ -26,6 +26,6 @@
 4. Conocer **temas avanzados** (bases vectoriales, RAG, testing, optimización) y realizar un proyecto capstone.  
 5. **Aplicar IA de forma avanzada en la creación de contenido multimedia** (composición musical, edición de video, clonación de voz, difusión en redes sociales, etc.), unificando todo lo aprendido (LLMs, automatización, hosting).
 
-**Recomendación**: Dedicando **10–12 horas** por semana, en **5 meses** (20 semanas), te vuelves altamente competente en IA y su aplicación creativa/profesional.
+**Recomendación**: Dedicando ~10–12 horas por semana, en 5 meses (20 semanas), te vuelves altamente competente en IA y su aplicación creativa/profesional.
 
 ---
