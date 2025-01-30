@@ -1,10 +1,10 @@
-# Mes 1: Fundamentos de Python y Conceptos Básicos de IA
+# Mes 1: Fundamentos de Python y Conceptos Básicos de IA (Versión Extensa)
 
-En este mes sentamos las bases de Python y una introducción a Machine Learning clásico. Consta de 4 semanas (1 a 4).
+En este mes sentamos las bases de Python y una introducción a Machine Learning clásico. Consta de 4 semanas (Semana 1 a 4).
 
 ---
 
-## Semana 1 (10–12 hrs)
+## Semana 1: Instalación y Sintaxis de Python
 
 ### Objetivo
 Instalar y configurar tu entorno de Python; adquirir la base de la sintaxis de Python.
@@ -26,21 +26,18 @@ Instalar y configurar tu entorno de Python; adquirir la base de la sintaxis de P
    - Practicar operaciones aritméticas y condicionales.
 
 #### ¿Por qué es importante?
-- Python es la **base** para casi todo en IA (scripts, manejo de datos, APIs).
-- Un entorno virtual bien configurado evita conflictos de librerías y hace tus proyectos más organizados.
+- Python es la base para casi todo en IA (scripts, manejo de datos, APIs).
+- Un entorno virtual bien configurado evita conflictos de librerías.
 
 #### Ejemplo de Aplicación
-- Con un **script** que pida un texto al usuario, podrías en el futuro “conectarlo” a un LLM (lo verás en Mes 2).  
-- Si planeas hacer automatizaciones para tu pipeline de música o video (Mes 5), este conocimiento es crucial.
+- Un script que pida un texto al usuario y posteriormente se conecte a un LLM (Mes 2).
 
 ### Recursos Recomendados (Semana 1)
-- **freeCodeCamp (Python)** – gratis, con tutoriales largos (subtítulos en español).  
-- **Codecademy: “Learn Python”** – plataforma interactiva (en inglés, a veces con subtítulos).  
-- **Kaggle Micro-Courses (Intro a Python)** – ejercicios prácticos online.
+- **freeCodeCamp (Python)**, **Codecademy: “Learn Python”**, **Kaggle Micro-Courses (Intro a Python)**
 
 ---
 
-## Semana 2 (10–12 hrs)
+## Semana 2: Funciones, Módulos y Manejo de Datos
 
 ### Objetivo
 Profundizar en funciones, módulos y manejo de datos con `pandas`.
@@ -61,20 +58,18 @@ Profundizar en funciones, módulos y manejo de datos con `pandas`.
    - Practicar limpieza de datos (eliminar valores nulos, formatear columnas).
 
 #### ¿Por qué es importante?
-- Manejo de datos es esencial para entrenar IA, filtrar datasets o preprocesar información.  
-- Te servirá en Mes 2 y en Mes 5 si necesitas manipular grandes volúmenes de texto, metadatos de audio/video, o cualquier dataset.
+- Manejo de datos es esencial para entrenar IA o filtrar datasets.  
+- Te servirá en Mes 2 y 5 si necesitas manipular grandes volúmenes de texto o metadatos de audio/video.
 
 #### Ejemplo de Aplicación
-- Podrías convertir un CSV de **metadatos de tus canciones** (autor, fecha, género) en un dataframe `pandas` y más tarde aplicar IA para clasificarlas o generar recomendaciones.
+- Convertir un CSV de metadatos de canciones en un dataframe `pandas` y más tarde aplicar IA para clasificarlas.
 
 ### Recursos Recomendados (Semana 2)
-- **Udemy: “Complete Python Bootcamp” (Jose Portilla)** – curso pagado, muy popular.  
-- **Kaggle Micro-Courses: Intro a pandas** – ejercicios prácticos concisos.  
-- **Documentación oficial de Python** para profundizar en funciones y módulos.
+- **Udemy: “Complete Python Bootcamp”**, **Kaggle Micro-Courses: pandas**, **Doc oficial de Python**
 
 ---
 
-## Semana 3 (10–12 hrs)
+## Semana 3: ML Esencial con scikit-learn
 
 ### Objetivo
 Familiarizarse con los conceptos esenciales de ML y ver un ejemplo práctico con `scikit-learn`.
@@ -82,60 +77,59 @@ Familiarizarse con los conceptos esenciales de ML y ver un ejemplo práctico con
 ### Contenido Detallado
 
 1. **Conceptos de ML**  
-   - Aprendizaje supervisado vs. no supervisado, set de entrenamiento y test, sobreajuste (overfitting).  
+   - Supervisado vs. no supervisado, train/test split, sobreajuste (overfitting).  
    - Métricas: precisión (accuracy), recall, F1-score.
 
 2. **Práctica con `scikit-learn`**  
    - Instalar `scikit-learn` (`pip install scikit-learn`).  
-   - Usar el dataset de Iris para entrenar un modelo (por ejemplo, `RandomForestClassifier`).  
+   - Usar el dataset de Iris para entrenar un modelo (ej. `RandomForestClassifier`).  
    - Separar datos en train/test, entrenar, predecir, medir exactitud.
 
 3. **Mini-ejemplo**  
    - Mostrar un confusion matrix si es posible, o al menos la precisión.
 
 #### ¿Por qué es importante?
-- Aunque gran parte del plan se orienta a LLMs, entender la base del ML tradicional te enseña cómo evaluar y medir rendimiento.  
-- En Mes 5 podrías querer clasificar tus clips de audio/video según ciertos criterios.
+- Aunque gran parte del plan se oriente a LLMs, entender la base del ML tradicional te enseña a evaluar y medir rendimiento.
+- En Mes 5 podrías querer clasificar clips de audio/video.
 
 #### Ejemplo de Aplicación
-- Podrías clasificar “clips de audio aptos o no aptos” si tuvieras un dataset etiquetado. Con scikit-learn, sabrías medir la precisión del clasificador.
+- Clasificar “clips de audio aptos o no aptos” si tuvieras un dataset etiquetado.
 
 ### Recursos Recomendados (Semana 3)
-- **Andrew Ng’s “Machine Learning”** en Coursera (con subtítulos en español).  
-- **fast.ai - “Practical Deep Learning for Coders”** – más enfocado en deep learning, en inglés.  
-- **Documentación de scikit-learn** ([scikit-learn.org](https://scikit-learn.org/)).
+- **Andrew Ng’s “Machine Learning”** en Coursera  
+- **fast.ai - “Practical Deep Learning for Coders”**  
+- **Documentación de scikit-learn**
 
 ---
 
-## Semana 4 (10–12 hrs)
+## Semana 4: Primeros Pasos en Prompt Engineering
 
 ### Objetivo
-Introducción a la **Ingeniería de Prompts** (Prompt Engineering) con ChatGPT / GPT-4.
+Introducir la Ingeniería de Prompts (Prompt Engineering) con ChatGPT / GPT-4.
 
 ### Contenido Detallado
 
 1. **Uso Básico de ChatGPT / GPT-4**  
-   - Crear prompts simples y observar resultados.  
-   - Experimentar con estilos de pregunta (instrucciones detalladas vs. breves, roles).
+   - Zero-shot, few-shot, chain-of-thought.  
+   - Controlar la longitud de respuesta y estilo.
 
-2. **Prompt Engineering Inicial**  
-   - Conceptos: zero-shot, few-shot, chain-of-thought.  
-   - Ejemplos: “Explica un tema complejo a un niño de 5 años”, “Genera un resumen de este texto…”, “Dame 5 ideas para un video”.
+2. **Prompt Cookbook**  
+   - Crear tu propio registro de prompts y resultados.  
+   - Experimentar con prompts para resúmenes, reescritura, etc.
 
-3. **Documentar Resultados**  
-   - Crea tu propio “Prompt Cookbook”: anota prompts efectivos y salidas logradas.
+3. **Ejercicios**  
+   - Pedir a ChatGPT que explique temas de Python o ML con distintos estilos.
 
 #### ¿Por qué es importante?
-- En Mes 2 profundizarás en LLMs y verás cómo estructurar prompts para obtener calidad.  
-- La ingeniería de prompts es la **base** de la automatización con ChatGPT y otras IA generativas, incluyendo la aplicación a contenido musical o guiones de video.
+- En Mes 2 profundizarás en LLMs y en estructurar prompts para alta calidad.  
+- La ingeniería de prompts es la base de la automatización con ChatGPT y otras IA.
 
 #### Ejemplo de Aplicación
-- Puedes pedirle a ChatGPT que escriba la **letra de una canción** o un **guion de video**. Si no sabes “ingeniería de prompts”, la salida será pobre.
+- Pedirle a ChatGPT que escriba letras de canciones o guiones de video. Sin buenos prompts, la salida será pobre.
 
 ### Recursos Recomendados (Semana 4)
-- **OpenAI Documentation (Prompt Examples)**  
-- **Learn Prompting** ([learnprompting.org](https://learnprompting.org))  
-- Blogs de la comunidad (Medium, dev.to) sobre ejemplos de prompts.
+- **OpenAI Docs (Prompt Examples)**, **Learn Prompting**  
+- Blogs (Medium, dev.to) sobre ejemplos de prompts
 
 ---
 
