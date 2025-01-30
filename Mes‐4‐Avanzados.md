@@ -1,4 +1,4 @@
-# Mes 4: Temas Avanzados y Pulido Final (Versión Extensa)
+# Mes 4: Temas Avanzados y Pulido Final
 
 Profundizamos en bases vectoriales, RAG, agentes múltiples y finalizamos con un proyecto “capstone”.
 
