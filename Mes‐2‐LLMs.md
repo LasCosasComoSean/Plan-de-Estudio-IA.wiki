@@ -1,4 +1,4 @@
-# Mes 2: LLMs, Prompt Engineering Avanzado y Agentes (Versión Extensa)
+# Mes 2: LLMs, Prompt Engineering Avanzado y Agentes
 
 Conectarás Python con la API de OpenAI, usarás frameworks (LangChain) y crearás agentes que automaticen pasos.
 
